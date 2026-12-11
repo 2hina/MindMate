@@ -8,3 +8,4 @@ setuptools
 gunicorn
 psycopg2-binary
 dj-database-url
+whitenoise==6.12.0
