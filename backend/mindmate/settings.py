@@ -116,6 +116,9 @@ CORS_ALLOWED_ORIGINS = [
     "https://mind-mate-khaki.vercel.app",
     "http://localhost:3000",
 ]
+CORS_ALLOWED_ORIGIN_REGEXES = [
+    r"^https://mind-mate-.*\.vercel\.app$",
+]
 CORS_ALLOW_CREDENTIALS = True
 CSRF_TRUSTED_ORIGINS = [
     "https://mind-mate-khaki.vercel.app",
